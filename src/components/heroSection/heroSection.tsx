@@ -98,11 +98,8 @@ const HeroSection = ({
             />
             <div className="hero-gradient absolute inset-0" />
             <div className="absolute inset-0 flex flex-col justify-end p-3 sm:p-6 lg:p-10">
-              <div className="mb-2 sm:mb-4 flex items-center justify-between gap-4">
+              <div className="mb-2 sm:mb-4">
                 <span className="tag-editorial !text-white/80 text-[9px] sm:text-[10px]">{sectionName}</span>
-                <div className="text-white/70 [&_button]:!text-white/70 [&_button:hover]:!text-white [&_button:hover]:!bg-white/20 [&_button]:transition-all [&_button]:h-7 [&_button]:w-7 sm:[&_button]:h-8 sm:[&_button]:w-8">
-                  <RealtedPostIcons post={post} />
-                </div>
               </div>
               <h1 className="editorial-heading max-w-4xl text-balance text-xl sm:text-4xl lg:text-5xl xl:text-6xl !text-white font-normal leading-[1.1]">
                 {post.title}
